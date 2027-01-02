@@ -7,4 +7,4 @@ Menú animado en la tele del restaurante, pedidos desde la mesa y avisos por voz
   ¿Más teles en el mismo local? Instala la misma app en cada una, ábrela en el mismo Wi-Fi y pulsa ▼ en su control. Desde el celular del dueño, en Ajustes, «Otras teles», se elige qué enseña cada una.
 - **Celular Android del dueño y del equipo**: [Vitrina-Equipo.apk](https://github.com/Csantos2017/vitrina/raw/main/Vitrina-Equipo.apk)
 
-Los enlaces son siempre los mismos y bajan la versión más reciente. Ahora: Vitrina 2.6, para la tele y para el celular.
+Los enlaces son siempre los mismos y bajan la versión más reciente. Ahora: Vitrina 2.7, para la tele y para el celular.
